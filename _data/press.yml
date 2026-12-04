@@ -29,6 +29,14 @@
       url: "https://www.ucdavis.edu/news/laurels-10-case-awards-nsf-career-award-more"
       author: "Cody Kitaura"
       tag: Award
+    - title: "College of Engineering Celebrates Outstanding Faculty for Teaching, Research"
+      source: "UC Davis Engineering"
+      url: "https://engineering.ucdavis.edu/news/college-engineering-celebrates-outstanding-faculty-teaching-research"
+      tag: Award
+    - title: "Red-tailed hawks adapt their flight to overcome missing feathers"
+      source: "Earth.com"
+      url: "https://www.earth.com/news/red-tailed-hawks-adapt-their-flight-to-overcome-missing-feathers/"
+      doi: "10.1098/rsif.2025.1082"
     - title: "The Wrist Trick That Keeps Molting Hawks Airborne"
       source: "A-Z Animals"
       url: "https://a-z-animals.com/articles/molting-hawks-reveal-a-surprising-secret-to-staying-airborne/"

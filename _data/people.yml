@@ -176,7 +176,12 @@ groups:
         pronouns: he/him
         field: "Mech + Aero Engineering"
         photo: /assets/img/people/zak-conte.jpg
-
+      - name: Soren Olson
+        role: Undergraduate Social Media Coordinator
+        start: 2026
+        # pronouns: he/him
+        field: "Political Science"
+        photo: /assets/img/people/soren-olson.jpg
 
   # Non-undergraduate visitors (visiting undergrads go in the undergrad group).
   # Same empty-group rules as msc above.
