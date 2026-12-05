@@ -10,10 +10,14 @@
 - year: 2026
   items:
     - title: "Studying the Science of Raptor Flight with Motion Capture at the BIRD Lab"
-      source: "Allatra Media"
+      source: "OptiTrack"
       url: "https://www.optitrack.com/news/studying-the-science-of-raptor-flight-with-motion-capture-at-the-bird-lab"
       author: "OptiTrack"
       tag: Center
+    - title: "Bird Nostrils Inspire Pressure Sensors That Let Drones Ride Wakes Like Geese"
+      source: "Bioengineer.org"
+      url: "https://bioengineer.org/bird-nostrils-inspire-pressure-sensors-that-let-drones-ride-wakes-like-geese/"
+      doi: "10.1038/s44172-026-00790-6"
     - title: "Pressure Sensors Placed Like a Bird's Nostrils Could Help Drones Fly in Formation"
       source: "Allatra Media"
       url: "https://allatra.media/news/ai-tech-nares-pressure-sensing-formation-flight"
@@ -28,10 +32,6 @@
       source: "UC Davis"
       url: "https://www.ucdavis.edu/news/laurels-10-case-awards-nsf-career-award-more"
       author: "Cody Kitaura"
-      tag: Award
-    - title: "College of Engineering Celebrates Outstanding Faculty for Teaching, Research"
-      source: "UC Davis Engineering"
-      url: "https://engineering.ucdavis.edu/news/college-engineering-celebrates-outstanding-faculty-teaching-research"
       tag: Award
     - title: "Red-tailed hawks adapt their flight to overcome missing feathers"
       source: "Earth.com"

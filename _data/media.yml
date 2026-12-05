@@ -11,6 +11,7 @@
   year: 2026
   url: "https://www.kcra.com/article/uc-davis-raptor-flight-study-drone-technology/74485232"
   featured: true
+  image: /assets/img/news/kcra3.png
   tag: "Feature"
 
 - title: "BIRD Lab and California Raptor Center - Success Story"
@@ -49,7 +50,7 @@
   url: "https://www.comstocksmag.com/podcast/bio-informed-flight-christina-harvey-and-michelle-hawkins"
   tag: "Feature"
   featured: true
-
+  image: /assets/img/news/comstockcover.png
 
 - title: "Try the hard things and see what happens"
   kind: podcast
