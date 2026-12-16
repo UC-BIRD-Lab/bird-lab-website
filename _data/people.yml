@@ -55,15 +55,17 @@ groups:
         pronouns: he/him
         field: "Mech + Aero Engineering"
         start: 2023
-        photo: /assets/img/people/kaleb-bordner.jpg
+        photo: /assets/img/people/kaleb-headshot.webp
         email: kkbordner@ucdavis.edu
         scholar: https://scholar.google.com/citations?user=8-F5ePIAAAAJ&hl=en&authuser=1
+        website: https://woodentoken.github.io/blog/about/
         orcid: 0009-0005-9105-1130
         linkedin: https://www.linkedin.com/in/kaleb-bordner-0b45b78a/
         github: https://github.com/woodentoken
         note: Bird-informed morphing tail flight dynamics & control.
         awards:
           - "ORAU Fellowship"
+
       - name: Francisco Jackson
         role: PhD Candidate
         pronouns: he/him/they
@@ -75,6 +77,7 @@ groups:
         note: Aerodynamic study of bird perching through dynamic stall.
         awards:
           - "ORAU Fellowship"
+
       - name: Alex Fillman
         role: PhD Researcher
         pronouns: she/her
@@ -87,6 +90,7 @@ groups:
         awards:
           - "Maury Hull Fellowship"
           - "N&M Sarigul-Klijn Award"
+
       - name: Faiza Alvi
         role: PhD Researcher
         pronouns: she/her
@@ -99,6 +103,7 @@ groups:
         note: Avian airfoil geometry and aerodynamics.
         awards:
           - "Cota-Robles Fellowship"
+
       - name: Cooper Cook
         role: PhD Researcher
         pronouns: he/him
@@ -109,6 +114,7 @@ groups:
         orcid: 0009-0000-5656-4620
         linkedin: https://www.linkedin.com/in/coopertcook/
         note: Morphing aerodynamics · Photogrammetry
+
       - name: Joshua Booth
         role: PhD Researcher
         pronouns: he/him
@@ -118,6 +124,7 @@ groups:
         email: jmbooth@ucdavis.edu
         linkedin: https://www.linkedin.com/in/joshua-booth
         note: Maneuverability & agility in morphing-wing dynamics.
+
       - name: Amanda de Barros Piffer
         role: Visiting PhD Researcher
         pronouns: she/her
