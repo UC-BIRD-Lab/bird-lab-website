@@ -1400,8 +1400,8 @@ a.card--link h3 { color: var(--c-navy); }
 
 /* Research projects: arriving at #project-<lead> highlights it and dims the rest. */
 .projects-grid .proj-card { transition: opacity .2s ease, transform .18s ease, box-shadow .18s ease; }
-.projects-grid:has(.proj-card:target) .proj-card { opacity: .35; }
-.projects-grid .proj-card:target { opacity: 1; transform: translateY(-3px); box-shadow: var(--shadow-lg); border-color: var(--c-blue-500); }
+.projects-grid:has(.proj-card:target) .proj-card:not(:target) { opacity: .35; }
+.projects-grid .proj-card:target { transform: translateY(-3px); box-shadow: var(--shadow-lg); border-color: var(--c-blue-500); }
 
 /* Milestone text links (News + home timeline) */
 .ev-text a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
