@@ -9,8 +9,13 @@
 
 - year: 2026
   events:
-    - { date: "October 2026", type: people, text: "Dr. Grace Gu's group from UC Berkeley visited to see the raptors, CALI and the wind tunnel, and to meet Dr. Zhaodan Kong's group." }
+    - { date: "December 2026", type: talk, text: "Dr. Harvey gave an invited talk at the IEEE-RAS International Conference on Humanoid Robots (Santa Clara, CA)." }
+    - { date: "November 2026", type: talk, text: "Francisco Jackson and Dr. Harvey gave talks at the APS Division of Fluid Dynamics Annual Meeting (Orlando, FL)." }
+    - { date: "November 2026", type: people, text: "Welcome to Soren Olson, who joined the lab as our Social Media Coordinator." }
+    - { date: "October 2026", type: talk, text: "Alex Fillman and Dr. Harvey gave talks at the Bay Area Robotics Symposium (Berkeley, CA)." }
     - { date: "October 2026", type: talk, text: "Cooper Cook and Alex Fillman represented the lab at OptiTrack's OptiFest." }
+    - { date: "October 2026", type: service, text: "The lab met visitors at the California Raptor Center open house." }
+    - { date: "October 2026", type: people, text: "Welcome to Amanda de Barros Piffer, a visiting PhD researcher in veterinary medicine who studies range of motion and wing morphology." }
     - { date: "September 2026", type: paper, text: "Paper led by Adam Zhu in Communications Engineering on nares-inspired sensing for formation flight." }
     - { date: "September 2026", type: service, text: "The lab launched the CALI Peer Mentoring Program, 'Anything that Moves: New Ideas from New Perspectives.' Eighty students applied to join.", link: "/cali/#mentoring", link_text: "CALI Peer Mentoring Program" }
     - { date: "September 2026", type: people, text: "We're hiring! Applications for a postdoctoral scholar are open until September 30 — details on the Join page." }
