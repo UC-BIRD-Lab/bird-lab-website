@@ -139,7 +139,6 @@ groups:
   - id: undergrad
     title: Undergraduate Researchers
     members:
-
       - name: Narihide Fujita
         role: Undergraduate Researcher
         start: 2025
@@ -164,12 +163,6 @@ groups:
         pronouns: he/him
         field: "Mech + Aero Engineering"
         photo: /assets/img/people/prabhat-karthikeyan.jpg
-      - name: Haelie Tweet
-        role: Undergraduate Researcher
-        start: 2026
-        pronouns: she/her
-        field: "Mech + Aero Engineering"
-        photo: /assets/img/people/haelie-tweet.jpg
       - name: Zak Conte
         role: Undergraduate Researcher
         start: 2026
@@ -273,3 +266,9 @@ alumni:
         photo: /assets/img/people/ava-lewis.jpg
         awards:
           - "AIAA Rising Star in Aerospace"
+      - name: Haelie Tweet
+        role: Undergraduate Researcher
+        start: 2026
+        pronouns: she/her
+        field: "Mech + Aero Engineering"
+        photo: /assets/img/people/haelie-tweet.jpg

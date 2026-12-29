@@ -26,7 +26,7 @@ requires that we maximize the signal-to-noise in every figure.
 <div class="callout callout--stop" markdown="1" id="non-negotiables">
 **Lab policy: the non-negotiables**
 
-- Every figure is generated end-to-end from code (R or Python). No data manipulation or axis alignment in Illustrator.
+- Every data plot is generated end-to-end from code (R or Python), including axes, labels, and the alignment of multi-plot panels. Illustrator is for final layout only (see below), never for changing or aligning anything that carries data.
 - The generation script lives in the manuscript repository, clearly named per figure, with raw data versioned.
 - All figures are vector (PDF / EPS / SVG) or ≥500 DPI PNG.
 - All figures use a consistent, colorblind-safe palette.
@@ -166,9 +166,10 @@ Use one clean sans-serif font; consistent hierarchy; clean axes. Whitespace is s
 
 ### Adobe Illustrator (or similar open source tools)
 
-Use it for manuscript-final layout only: assembling non-axis based code-output panels, nudging
-alignments, resizing to journal requirements. Lock aspect ratio when resizing and don't ungroup data elements.
-**Never** adjust axes, labels, or data values in Illustrator.
+Use it for manuscript-final layout only: combining finished panels, adding panel letters (A, B, C), adjusting the spacing between panels, and resizing to journal requirements. Lock the aspect ratio when resizing, and don't ungroup data elements. Never adjust axes, axis labels, or data values in Illustrator. If any of those need to change, change the code and re-export.
+
+- OK: placing a finished, code-generated plot next to a CAD rendering, photo, or schematic.
+- Not OK: lining up the axes of two or more plots by hand. Build those as one multi-panel figure in code.
 
 ### Lab R theme (ggplot2)
 
