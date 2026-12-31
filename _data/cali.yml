@@ -22,7 +22,7 @@ funding:
   note: "DURIP support from:"
   name: DEVCOM Army Research Laboratory
   logo: /assets/img/partners/arl.png
-  url: https://www.arl.army.mil/
+  url: https://arl.devcom.army.mil/
 
 # Equipment. `specs` are the headline number tiles; `equipment` is the detail
 # table beneath them. Model names use vendor spelling. Frame rates and
