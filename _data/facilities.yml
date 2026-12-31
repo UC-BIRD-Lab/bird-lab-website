@@ -33,7 +33,7 @@
     note: "DURIP support from:"
     name: DEVCOM Army Research Laboratory
     logo: /assets/img/partners/arl.png
-    url: https://www.arl.army.mil/
+    url: https://arl.devcom.army.mil/
   specs:
     - { value: "44", label: "OptiTrack Versa 120x motion capture cameras" }
     - { value: "9", label: "high-speed Phantom cameras" }
